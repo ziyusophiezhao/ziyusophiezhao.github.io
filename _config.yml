@@ -25,8 +25,8 @@ author:
   # Biographic information
   avatar           : "ziyuzhao_december2024.JPG"
   name             : "Ziyu Sophie Zhao"
-  pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
+  pronouns         : "she/her"  
+  bio              : "3rd year PhD student in Communication with designated emphasis in Computational Social Science @ UC Davis | Social Media & Attention Researcher"
   location         : "Davis, CA"
   uri              : # URL
   email            : "szzhao@ucdavis.edu" 
@@ -37,11 +37,10 @@ author:
   googlescholar    : "https://scholar.google.com/citations?user=5wjz3pQAAAAJ&hl=en"
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : "https://orcid.org/yourorcidurl"
+  orcid            : "https://orcid.org/0009-0008-2205-7418"
   semantic         : # URL
   ssrn             : # URL
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  researchgate     : # URL
+  researchgate     : "https://www.researchgate.net/profile/Ziyu-Zhao-26?ev=hdr_xprf"
 
 
 
@@ -49,13 +48,12 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "academicpages"
+  github           : "ziyusophiezhao"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
   # Social media
   artstation       : # Username
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
@@ -64,7 +62,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : "https://www.linkedin.com/in/ziyusophiezhao/"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
