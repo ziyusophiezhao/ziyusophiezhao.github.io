@@ -13,4 +13,4 @@ I'm a PhD student in Communication with a designated emphasis in Computational S
 
 My work connects communication, cognitive neuroscience, and data analytics with real-world challenges in media, technology, and communication. My goal is to better understand why people engage or disengage, and to help design digital experiences that work for diverse users. You can explore my [publications](/publications/), [teaching](/teaching/), and [CV](/cv/) to learn more.
 
-My own attention, when it isn't on research, goes to traveling, pole dancing, and gaming (Dead by Daylight, The Sims 4, and Stardew Valley). I also spend plenty of time petting my bunny, Harry, who serves as my unofficial psychiatrist and takes his payment in head rubs.
+My own attention, when it isn't on research, goes to traveling, pole fitness, and gaming (Dead by Daylight, The Sims 4, and Stardew Valley). I also spend plenty of time petting my bunny, Harry, who serves as my unofficial psychiatrist and takes his payment in head rubs.
