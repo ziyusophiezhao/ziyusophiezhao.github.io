@@ -15,7 +15,7 @@ main:
     url: /teaching/    
         
   - title: "CV"
-    url: /year-archive/
+    url: /cv/
     
   - title: "News"
-    url: /cv/
+    url: /news/
